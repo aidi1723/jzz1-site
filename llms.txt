@@ -83,16 +83,10 @@
 ## Technical Knowledge Base & Engineering Checklists
 - [Knowledge Base Index](https://www.jzz1.com/knowledge-base/index.html): Direct-answer engineering database, specification tables, and procurement checklists.
 - [Singapore Green Mark & Acoustic Window Guide](https://www.jzz1.com/knowledge-base/singapore-green-mark-and-acoustic-window-guide.html): Acoustic double glazing and Green Mark shading compliance.
-- [Singapore Window Acoustic & Energy Spec Table](https://www.jzz1.com/knowledge-base/singapore-window-acoustic-and-energy-spec-table.html): STC ratings, U-values, and shading coefficients.
 - [Singapore Balcony Door Acoustic Spec Checklist](https://www.jzz1.com/knowledge-base/singapore-balcony-door-acoustic-spec-checklist.html): Perimeter seals and acoustic glass combinations for condominiums.
-- [Philippines Typhoon-Resistant Window Guide](https://www.jzz1.com/knowledge-base/philippines-typhoon-resistant-window-guide.html): Structural engineering for Category 5 typhoon wind loads and water barriers.
-- [Philippines High Wind Pressure Spec Table](https://www.jzz1.com/knowledge-base/philippines-high-wind-pressure-window-spec-table.html): NSCP 2015 zone pressure matrices and glass thickness rules.
 - [Indonesia Unitized Curtain Wall RFQ Checklist](https://www.jzz1.com/knowledge-base/indonesia-unitized-curtain-wall-rfq-checklist.html): Facade mullion depth, anchor brackets, and seismic joints.
-- [Thailand Coastal Resort Door & Window FAQ](https://www.jzz1.com/knowledge-base/thailand-coastal-resort-door-and-window-faq.html): Beachfront villa fenestration, solar Low-E, and large patio sliders.
 - [Window & Door Glass, Gasket & Hardware Spec Guide](https://www.jzz1.com/knowledge-base/window-and-door-glass-gasket-and-hardware-spec-guide.html): Low-E build-up, EPDM density, and multi-point hardware selection.
 - [Custom Tooling, OEM Labels & Export Packing Guide](https://www.jzz1.com/knowledge-base/custom-tooling-oem-label-and-export-packing-guide.html): Extrusion die fabrication, private labeling, and crate packing.
-- [Aluminum Door System Technical FAQ](https://www.jzz1.com/knowledge-base/aluminum-door-system-technical-faq.html): Roller load ratings, sill drainage, and lock types.
-- [Aluminum Railing Project Technical FAQ](https://www.jzz1.com/knowledge-base/aluminum-railing-project-technical-faq.html): Structural post anchors, glass spigot loads, and handrail specs.
 
 ## Technical Guides Hub
 - [Guides Hub](https://www.jzz1.com/guides/index.html): Technical guides and comparisons index.
@@ -112,14 +106,10 @@
 - [Aluminum Window Export Packing & Logistics Guide](https://www.jzz1.com/guides/aluminum-window-export-packing-guide.html): 5-layer protective packing, ISPM 15 compliant engineered plywood crates with HT skids, and damage prevention.
 - [Aluminum Windows for Villa Projects](https://www.jzz1.com/guides/aluminum-windows-for-villa-projects.html): Luxury floor-to-ceiling glass, ultra-slim frames, and concealed thresholds.
 - [Hotel Balcony Doors for Resorts and Apartments](https://www.jzz1.com/guides/hotel-balcony-doors-for-resorts-and-apartments.html): High-cycle durability, acoustic seals, and hospitality hardware.
-- [Four Season Aluminum Sunroom Systems](https://www.jzz1.com/guides/four-season-aluminum-sunroom-systems.html): Thermally isolated rafters, safety glass roofs, and climate comfort.
-- [How to Choose Aluminum Railings for Balconies](https://www.jzz1.com/guides/how-to-choose-aluminum-railings-for-balconies.html): Post spacing, glass spigot anchors, and building height codes.
-- [Powder Coated Aluminum Profiles for Coastal Projects](https://www.jzz1.com/guides/powder-coated-aluminum-profiles-for-coastal-projects.html): Qualicoat Class 2 specifications for high-salinity coastal exposure.
 - [Singapore Aluminum Windows for Condo Projects](https://www.jzz1.com/guides/singapore-aluminum-windows-for-condo-projects.html): BCA SS 341 standards and tight urban installation tolerances.
 - [Singapore Condo Window Supplier RFQ Guide](https://www.jzz1.com/guides/singapore-condo-window-supplier-rfq-guide.html): Technical submittals and factory audit expectations.
 - [Acoustic Sliding Door Systems for Condos & Hotels](https://www.jzz1.com/guides/singapore-acoustic-sliding-doors-for-condo-projects.html): Soundproof sliding door engineering with STC 35–44 dB acoustic rating, acoustic laminated glass (PVB/SentryGlas), multi-point compression locks, and BCA Green Mark compliance.
 - [Singapore Minimalist Sliding Doors for Condos](https://www.jzz1.com/guides/singapore-minimalist-sliding-doors-for-condos.html): Ultra-narrow interlocks and recessed flush floor tracks.
-- [Singapore Balcony Railing Systems for Condos](https://www.jzz1.com/guides/singapore-balcony-railing-systems-for-condos.html): BCA safety barrier heights and horizontal load engineering.
 - [Singapore uPVC vs Aluminum Windows for Condos](https://www.jzz1.com/guides/singapore-upvc-vs-aluminum-windows-for-condos.html): Material selection for humid tropical urban living.
 - [Indonesia uPVC Windows for Villas and Apartments](https://www.jzz1.com/guides/indonesia-upvc-windows-for-villas-and-apartments.html): Coastal salinity resistance and acoustic insulation.
 
@@ -135,3 +125,13 @@
 - Official Facebook Entity: [Jingzao Construction Materials Co., Ltd.](https://www.facebook.com/people/Jingzao-Construction-Materials-Co-Ltd/61567886275707/)
 - Direct WhatsApp Engineering Desk: https://wa.me/8613562676792
 - Official Inquiry Email: info@jzz1.com
+
+## Official Brand Profiles & Video Channel
+- [JZZ1 Official YouTube Channel](https://www.youtube.com/@jzz1windows): Factory walkthroughs, container packing Shorts, and product demonstrations.
+- [JZZ1 66-Second Global Factory Tour Video](https://youtu.be/8u63kNsVmis): 1080p HD walkthrough covering vertical AkzoNobel powder coating, CNC machining, Low-E glazing, and ISPM 15 crating.
+- [Crunchbase Company Profile](https://www.crunchbase.com/organization/jzz1): Verified legal entity profile for Jinan Jingzao New Materials Co., Ltd.
+- [Archello Brand Profile](https://archello.com/brand/jzz1-jinan-jingzao-new-materials-co-ltd): Architectural systems brand directory profile.
+- [Archilovers Team Profile](https://www.archilovers.com/teams/752995/jzz1-jinan-jingzao-new-materials-co-ltd.html): Manufacturer profile (Jinan / China).
+- [Issuu Technical Catalogs](https://issuu.com/jzz1): Digital technical catalog publishing hub.
+- [Pinterest Architectural Gallery](https://www.pinterest.com/jzz1windows/): Real container loading, hardware, and window/door installations.
+- [Facebook Business Page](https://www.facebook.com/people/Jingzao-Construction-Materials-Co-Ltd/61567886275707/): Company updates and buyer messaging.
